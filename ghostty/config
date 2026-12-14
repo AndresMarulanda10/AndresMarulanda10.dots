@@ -18,7 +18,7 @@ font-feature = +liga
 # │                                  WINDOW                                      │
 # └──────────────────────────────────────────────────────────────────────────────┘
 
-background-opacity = 0.4
+background-opacity = 0.7
 background-blur-radius = 60
 
 window-decoration = true
